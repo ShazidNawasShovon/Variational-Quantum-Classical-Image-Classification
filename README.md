@@ -71,8 +71,8 @@ $$ U(x, \theta) = L(\theta_L) E(x) \dots L(\theta_1) E(x) $$
 
 ### Local Setup
 ```bash
-git clone https://github.com/your-username/hybrid-qcnn.git
-cd hybrid-qcnn
+git clone https://github.com/ShazidNawasShovon/Variational-Quantum-Classical-Image-Classification.git
+cd Variational-Quantum-Classical-Image-Classification
 
 # Create and activate a virtual environment
 # Windows
